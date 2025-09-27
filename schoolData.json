@@ -1,0 +1,475 @@
+{
+  "holidays": [],
+  "paymentDues": {
+    "1a": [
+      {
+        "id": 1753758289494,
+        "text": "35322234",
+        "date": "29/7/2025, 8:34:49 am",
+        "file": null,
+        "fileName": null,
+        "rollNumbers": [
+          "10"
+        ],
+        "expiryDate": null
+      }
+    ],
+    "7c": []
+  },
+  "keyInfo": [],
+  "facultyPosts": {},
+  "assignments": {
+    "1": [],
+    "2c": [],
+    "1a": []
+  },
+  "assignmentResults": {
+    "1757300603787": [
+      {
+        "assignmentId": 1757300603787,
+        "studentCode": "CB25-01-21",
+        "classCode": "1",
+        "score": 1,
+        "totalQuestions": 1,
+        "percentage": 100,
+        "results": [
+          {
+            "question": "2+3=?",
+            "options": {
+              "a": "5",
+              "b": "6",
+              "c": "7",
+              "d": "8"
+            },
+            "studentAnswer": "a",
+            "correctAnswer": "a",
+            "isCorrect": true
+          }
+        ],
+        "submittedAt": "8/9/2025, 8:35:09 am"
+      }
+    ]
+  },
+  "history": {
+    "admin": [
+      {
+        "id": 1753581868311,
+        "text": "dasara",
+        "date": "27/7/2025, 7:34:28 am",
+        "file": "/uploads/1753581868276-509645540-Ashok Kumar Reddy Chagameddy_page-0001.jpg",
+        "fileName": "Ashok Kumar Reddy Chagameddy_page-0001.jpg",
+        "expiryDate": "2025-08-06T02:04:28.311Z",
+        "type": "holiday",
+        "originalDate": "27/7/2025, 7:34:28 am"
+      },
+      {
+        "id": 1753581894694,
+        "text": "you have 100000 payment due",
+        "date": "27/7/2025, 7:34:54 am",
+        "file": "/uploads/1753581894645-3186004-Ashok Kumar Reddy Chagameddy.pdf",
+        "fileName": "Ashok Kumar Reddy Chagameddy.pdf",
+        "rollNumbers": [
+          "10"
+        ],
+        "expiryDate": "2025-08-24T02:04:54.694Z",
+        "type": "payment-due",
+        "originalDate": "27/7/2025, 7:34:54 am"
+      },
+      {
+        "id": 1753758289494,
+        "text": "35322234",
+        "date": "29/7/2025, 8:34:49 am",
+        "file": null,
+        "fileName": null,
+        "rollNumbers": [
+          "10"
+        ],
+        "expiryDate": null,
+        "type": "payment-due",
+        "originalDate": "29/7/2025, 8:34:49 am"
+      },
+      {
+        "id": 1753841330707,
+        "text": "3600000",
+        "date": "30/7/2025, 7:38:50 am",
+        "file": null,
+        "fileName": null,
+        "rollNumbers": [
+          "30"
+        ],
+        "expiryDate": "2025-08-04T02:08:50.707Z",
+        "type": "payment-due",
+        "originalDate": "30/7/2025, 7:38:50 am"
+      },
+      {
+        "text": "Fee certificate generated for Mandeep (1) - 2024-2025: Total: ₹500000, Paid: ₹250000, Due: ₹250000",
+        "date": "2025-09-07T08:37:35.746Z",
+        "type": "fee-certificate",
+        "originalDate": "2025-09-07T08:37:35.746Z"
+      },
+      {
+        "text": "Fee certificate generated for C.ads (10) - Class 1 - 2024-2025: Total: ₹23423, Paid: ₹12232, Due: ₹11191",
+        "date": "2025-09-07T09:29:36.981Z",
+        "type": "fee-certificate",
+        "originalDate": "2025-09-07T09:29:36.981Z"
+      },
+      {
+        "text": "Fee certificate generated for K.Ram (CB25-01-21) - Class 1 - 2024-2025: Total: ₹100000000, Paid: ₹10000000, Due: ₹90000000",
+        "date": "2025-09-08T03:00:18.169Z",
+        "type": "fee-certificate",
+        "originalDate": "2025-09-08T03:00:18.169Z"
+      },
+      {
+        "text": "Fee certificate generated for K.Ram (CB25-01-10) - Class 1 - 2024-2025: Total: ₹50000, Paid: ₹25000, Due: ₹25000",
+        "date": "2025-09-10T11:41:51.230Z",
+        "type": "fee-certificate",
+        "originalDate": "2025-09-10T11:41:51.230Z"
+      },
+      {
+        "text": "Received fee export from receptionist: 2 students, Total: ₹70,545.99, Collected: ₹10,000",
+        "date": "2025-09-27T02:30:17.745Z",
+        "type": "receptionist-export",
+        "originalDate": "2025-09-27T02:30:17.745Z"
+      }
+    ],
+    "faculty": {
+      "222p-2c": [
+        {
+          "id": 1753841580005,
+          "title": "physics",
+          "classCode": "2c",
+          "facultyCode": "222p-2c",
+          "questions": [
+            {
+              "question": "abcde",
+              "options": {
+                "a": "q",
+                "b": "w",
+                "c": "a",
+                "d": "f"
+              },
+              "correctAnswer": "c"
+            },
+            {
+              "question": "32423423",
+              "options": {
+                "a": "1",
+                "b": "9",
+                "c": "2",
+                "d": "0"
+              },
+              "correctAnswer": "c"
+            }
+          ],
+          "date": "30/7/2025, 7:43:00 am",
+          "expiryDate": "2025-08-06T02:13:00.005Z",
+          "isActive": true,
+          "type": "assignment-created",
+          "originalDate": "30/7/2025, 7:43:00 am"
+        }
+      ],
+      "222p-1a": [
+        {
+          "id": 1753844416158,
+          "classCode": "1a",
+          "facultyCode": "222p-1a",
+          "rollNumber": "10",
+          "fullName": "fdwer",
+          "fatherName": "ertqwer",
+          "examType": "Unit Test 1",
+          "subjects": {
+            "telugu": 20,
+            "hindi": 12,
+            "english": 14,
+            "mathematics": 3,
+            "science": 14,
+            "social": 12
+          },
+          "totalMarks": 75,
+          "maxMarks": 600,
+          "percentage": 13,
+          "date": "30/7/2025, 8:30:16 am",
+          "type": "progress-card",
+          "originalDate": "30/7/2025, 8:30:16 am"
+        },
+        {
+          "title": "maths assignment",
+          "text": "Assignment created: maths assignment",
+          "date": "1/9/2025, 7:40:37 am",
+          "type": "assignment-created",
+          "originalDate": "1/9/2025, 7:40:37 am"
+        },
+        {
+          "text": "Monthly attendance posted for Mandeep (10) - January 2025: 22/25 (88%)",
+          "date": "2025-09-01T02:58:34.253Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-01T02:58:34.253Z"
+        }
+      ],
+      "222P-5A": [
+        {
+          "text": "Monthly attendance posted for Mandeep (12) - July 2025: 15/20 (75%)",
+          "date": "2025-09-01T03:02:15.204Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-01T03:02:15.204Z"
+        }
+      ],
+      "222P-6B": [
+        {
+          "text": "Monthly attendance posted for Ram (22) - September 2025: 20/25 (80%)",
+          "date": "2025-09-01T03:03:03.837Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-01T03:03:03.837Z"
+        }
+      ],
+      "CB2501": [
+        {
+          "text": "Monthly attendance posted for K.Ram (CB25-01-21) - Class 1 - September 2025: 29/30 (97%)",
+          "date": "2025-09-08T03:02:33.247Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-08T03:02:33.247Z"
+        },
+        {
+          "text": "Monthly attendance posted for K.Ram (CB25-01-21) - Class 1 - September 2025: 29/30 (97%)",
+          "date": "2025-09-08T03:02:34.010Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-08T03:02:34.010Z"
+        },
+        {
+          "text": "Monthly attendance posted for K.Ram (CB25-01-21) - Class 1 - September 2025: 29/30 (97%)",
+          "date": "2025-09-08T03:02:34.228Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-08T03:02:34.228Z"
+        },
+        {
+          "title": "maths assignment",
+          "text": "Assignment created: maths assignment for Class 1",
+          "date": "8/9/2025, 8:33:23 am",
+          "type": "assignment-created",
+          "originalDate": "8/9/2025, 8:33:23 am"
+        },
+        {
+          "text": "Progress card for K.Ram (CB25-01-21) - Class 1 - Annual: 99%",
+          "date": "8/9/2025, 8:34:12 am",
+          "type": "progress-card",
+          "originalDate": "8/9/2025, 8:34:12 am"
+        },
+        {
+          "text": "Monthly attendance posted for K.Ram (CB25-01-21) - Class 1 - September 2025: 25/30 (83%)",
+          "date": "2025-09-08T03:26:53.539Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-08T03:26:53.539Z"
+        },
+        {
+          "text": "Progress card for K.Ram (CB25-01-21) - Class 1 - Unit Test 1: 99%",
+          "date": "8/9/2025, 8:57:49 am",
+          "type": "progress-card",
+          "originalDate": "8/9/2025, 8:57:49 am"
+        },
+        {
+          "text": "Monthly attendance posted for K.Ram (CB25-01-10) - Class 1 - July 2025: 10/20 (50%)",
+          "date": "2025-09-22T06:36:05.930Z",
+          "type": "monthly-attendance",
+          "originalDate": "2025-09-22T06:36:05.930Z"
+        }
+      ]
+    },
+    "receptionist": []
+  },
+  "progressCards": {
+    "1": [
+      {
+        "id": 1757300652159,
+        "classCode": "1",
+        "facultyCode": "CB2501",
+        "rollNumber": "21",
+        "studentCode": "CB25-01-21",
+        "fullName": "K.Ram",
+        "fatherName": "K.Chiru",
+        "examType": "Annual",
+        "subjects": {
+          "telugu": 100,
+          "hindi": 99,
+          "english": 98,
+          "mathematics": 100,
+          "science": 100,
+          "social": 98
+        },
+        "totalMarks": 595,
+        "maxMarks": 600,
+        "percentage": 99,
+        "date": "8/9/2025, 8:34:12 am"
+      },
+      {
+        "id": 1757302069737,
+        "classCode": "1",
+        "facultyCode": "CB2501",
+        "rollNumber": "21",
+        "studentCode": "CB25-01-21",
+        "fullName": "K.Ram",
+        "fatherName": "K.Chiru",
+        "examType": "Unit Test 1",
+        "subjects": {
+          "telugu": 98,
+          "hindi": 99,
+          "english": 100,
+          "mathematics": 100,
+          "science": 99,
+          "social": 100
+        },
+        "totalMarks": 596,
+        "maxMarks": 600,
+        "percentage": 99,
+        "date": "8/9/2025, 8:57:49 am"
+      }
+    ],
+    "1a": [
+      {
+        "id": 1753844416158,
+        "classCode": "1a",
+        "facultyCode": "222p-1a",
+        "rollNumber": "10",
+        "fullName": "fdwer",
+        "fatherName": "ertqwer",
+        "examType": "Unit Test 1",
+        "subjects": {
+          "telugu": 20,
+          "hindi": 12,
+          "english": 14,
+          "mathematics": 3,
+          "science": 14,
+          "social": 12
+        },
+        "totalMarks": 75,
+        "maxMarks": 600,
+        "percentage": 13,
+        "date": "30/7/2025, 8:30:16 am"
+      }
+    ]
+  },
+  "monthlyAttendance": [
+    {
+      "id": 1756695514253.7112,
+      "classCode": "1a",
+      "facultyCode": "222p-1a",
+      "month": 1,
+      "year": 2025,
+      "studentName": "Mandeep",
+      "studentRoll": "10",
+      "totalWorkingDays": 25,
+      "attendedDays": 22,
+      "percentage": 88,
+      "postedAt": "2025-09-01T02:58:34.253Z"
+    },
+    {
+      "id": 1756695735204.3467,
+      "classCode": "5a",
+      "facultyCode": "222P-5A",
+      "month": 7,
+      "year": 2025,
+      "studentName": "Mandeep",
+      "studentRoll": "12",
+      "totalWorkingDays": 20,
+      "attendedDays": 15,
+      "percentage": 75,
+      "postedAt": "2025-09-01T03:02:15.204Z"
+    },
+    {
+      "id": 1756695783837.444,
+      "classCode": "6b",
+      "facultyCode": "222P-6B",
+      "month": 9,
+      "year": 2025,
+      "studentName": "Ram",
+      "studentRoll": "22",
+      "totalWorkingDays": 25,
+      "attendedDays": 20,
+      "percentage": 80,
+      "postedAt": "2025-09-01T03:03:03.837Z"
+    },
+    {
+      "id": 1757302013539.4316,
+      "classCode": "1",
+      "facultyCode": "CB2501",
+      "studentCode": "CB25-01-21",
+      "month": 9,
+      "year": 2025,
+      "studentName": "K.Ram",
+      "studentRoll": "21",
+      "totalWorkingDays": 30,
+      "attendedDays": 25,
+      "percentage": 83,
+      "postedAt": "2025-09-08T03:26:53.539Z"
+    },
+    {
+      "id": 1758522965930.2798,
+      "classCode": "1",
+      "facultyCode": "CB2501",
+      "studentCode": "CB25-01-10",
+      "month": 7,
+      "year": 2025,
+      "studentName": "K.Ram",
+      "studentRoll": "10",
+      "totalWorkingDays": 20,
+      "attendedDays": 10,
+      "percentage": 50,
+      "postedAt": "2025-09-22T06:36:05.930Z"
+    }
+  ],
+  "feeCertificates": [
+    {
+      "id": 1757234255746.8699,
+      "studentRoll": "1",
+      "studentName": "Mandeep",
+      "fatherName": "A.Ram",
+      "totalFee": 500000,
+      "amountPaid": 250000,
+      "remainingDue": 250000,
+      "academicYear": "2024-2025",
+      "date": "2025-09-07T08:37:35.746Z",
+      "generatedBy": "admin"
+    },
+    {
+      "id": 1757237376981.2698,
+      "studentClass": "1",
+      "studentRoll": "10",
+      "studentName": "C.ads",
+      "fatherName": "saerfews",
+      "totalFee": 23423,
+      "amountPaid": 12232,
+      "remainingDue": 11191,
+      "academicYear": "2024-2025",
+      "date": "2025-09-07T09:29:36.981Z",
+      "generatedBy": "admin"
+    },
+    {
+      "id": 1757300418169.0571,
+      "studentClass": "1",
+      "studentRoll": "21",
+      "studentCode": "CB25-01-21",
+      "studentName": "K.Ram",
+      "fatherName": "K.Chiru",
+      "totalFee": 100000000,
+      "amountPaid": 10000000,
+      "remainingDue": 90000000,
+      "academicYear": "2024-2025",
+      "date": "2025-09-08T03:00:18.169Z",
+      "generatedBy": "admin"
+    },
+    {
+      "id": 1757504511230.3987,
+      "studentClass": "1",
+      "studentRoll": "10",
+      "studentCode": "CB25-01-10",
+      "studentName": "K.Ram",
+      "fatherName": "K.Chiru",
+      "totalFee": 50000,
+      "amountPaid": 25000,
+      "remainingDue": 25000,
+      "academicYear": "2024-2025",
+      "date": "2025-09-10T11:41:51.230Z",
+      "generatedBy": "admin"
+    }
+  ],
+  "receptionistFeeCertificates": []
+}
